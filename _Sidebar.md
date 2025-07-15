@@ -1,6 +1,6 @@
 ### Pages  
 - [[Home]]  
 - [[Methodology]]  
-- [[Preprocessing]]  
+- [[Preprocessing-Techniques]]  
 - [[Results]]  
 - [[Future Enhancements]]  
