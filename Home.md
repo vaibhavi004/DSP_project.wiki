@@ -11,8 +11,6 @@ This system was developed as part of the DSP course project under the guidance o
 
 - [Methodology](Methodology)
 - [Preprocessing Techniques](Preprocessing-Techniques)
-- [QRS Detection](QRS-Detection)
-- [Heart Rate Calculation](Heart-Rate-Calculation)
 - [Results](Results)
 - [Future Enhancements](Future-Enhancements)
 
